@@ -1,4 +1,4 @@
-### Privacy Policy for VikingGTD Suite
+### Privacy Policy for the VikingGTD Suite
 
 VikingGTD does not collect or distribute any information for any purpose, except to synchronize data between your devices, and integration with third-party systems that you explicitly enable.
 
